@@ -35,12 +35,19 @@ These are the public facing apps I built while with HDR. I also built a variety 
 
 ## Skills
 
+**Prompt Engineering**
+- Regular use of Claude Code, Codex, and other agentic or generative AI coding tools for rapid software engineering. I don't ship it if I don't understand it.
+  
+**Full Stack Development
+- NextJS for optimized SEO, or when a tightly coupled front and back end is appropriate
+  
 **Frontend Development**
 - React (TypeScript): Component architecture, custom hooks, state management
 - Blazor (Server & WebAssembly), Razor Pages, MVC
 - Raw Html/Css/JavaScript
 
 **Backend Development**
+- JavaScript/TypeScript, NestJS, ExpressJS
 - Full .NET Framework & API development
 - RESTful API design & integration
 - Entity Framework (code-first & database-first), LINQ, migrations
@@ -49,8 +56,8 @@ These are the public facing apps I built while with HDR. I also built a variety 
 **Testing & Quality Assurance**
 - Automated testing: Vitest, React Testing Library, xUnit
 
-**AI-Assisted Development**
-- GitHub Copilot, ChatGPT, Gemini for rapid prototyping & code optimization
+**Databases and SQL
+- Well-versed in MS Sql Server as well as Postgresql. Adept with db tables, views, stored procedures, and in-code queries as needed
 
 **Version Control & DevOps**
 - Git, GitHub Actions (CI/CD pipelines)
